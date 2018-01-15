@@ -1,0 +1,4 @@
+Welcome to the MONKEH BOT SUPPORT wiki!
+
+THE PREFIX FOR MONKEH IS / 
+
